@@ -4,8 +4,7 @@ Method for Outlining and Separating Existing Surface—Impacts on Glass
 Reference implementation of the image-processing workflow described in:
 
 - Paper 1: [S. Pietzsch, S. Wollny, P. Grimm. Separation and Analysis of Connected, Micrometer-
-Sized, High-Frequency Damage on Glass Plates due to Laser-Accelerated Material Frag-
-ments in Vacuum. Journal of Imaging. 2024], DOI: [https://doi.org/10.3390/jimaging10050101], (Chapter 5, Figure 7)
+Sized, High-Frequency Damage on Glass Plates due to Laser-Accelerated Material Fragments in Vacuum. Journal of Imaging. 2024], DOI: [https://doi.org/10.3390/jimaging10050101], (Chapter 5, Figure 7)
 - Paper 2: [S. Pietzsch, S. Wollny, and P. Grimm. From High to Low: A Numerical Experiment to
 Analyse Contour Detection at Resolution Loss in Images of Damaged Glass Plates. In
 Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing,

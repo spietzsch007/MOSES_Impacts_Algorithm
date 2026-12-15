@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "MOSES-Impacts Algorithm"
+type: software
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: "Pietzsch"
+    given-names: "Sabrina"
+    orcid: "https://orcid.org/0009-0006-6219-5642"
+repository-code: "https://github.com/spietzsch007/MOSES_Impacts_Algorithm"
+references:
+  - type: data
+    title: "Image datasets for Surface Damage on Glass Plates resulting from Laser-Matter Experiments"
+    doi: 10.5281/zenodo.25238615

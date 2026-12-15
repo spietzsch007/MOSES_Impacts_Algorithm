@@ -15,7 +15,7 @@ Applications and Technologies. 2025.], DOI: [https://doi.org/10.1145/3773276.377
 | Version | File | Description | DOI |
 |---|---|---|---|
 | v1.0.0 | `src/MOSES_Impacts_Algorithm_original.py` | Workflow of Paper 1 | 10.5281/zenodo.25241992 |
-| v2.0.0 | `src/MOSES_Impacts_Algorithm_adapted.py` | Adapted workflow of Paper 2 | see Zenodo record |
+| v2.0.0 | `src/MOSES_Impacts_Algorithm_adapted.py` | Adapted workflow of Paper 2 | 10.5281/zenodo.25244260 |
 
 All versions: https://doi.org/10.5281/zenodo.25241991 
 

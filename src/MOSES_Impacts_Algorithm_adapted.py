@@ -3,17 +3,14 @@ Method for Outlining and Separating Existing Surface—Impacts'
 
 version 2.0.0 (adapted workflow)
 
-Adapted Implements the processing workflow of Paper 1, as described in:
+Adapted Implements the processing workflow of Paper 1, as described in Paper 2:
     "From High to Low: A Numerical Experiment to 
     Analyse Contour Detection at Resolution Loss in Images of Damaged Glass Plates"
     https://doi.org/10.1145/3773276.3774286 
 
-Note: The paper presents this workflow as a flowchart only. This file is
-the reference implementation of that flowchart.
-
 Author:  Sabrina Pietzsch (ORCID: 0009-0006-6219-5642)
 License: MIT (see LICENSE)
-Repository: https://github.com/spietzsch007/MOSES_Impacts_Algorithm
+Repository: https://github.com/spietzsch007/MOSES_Impacts_Algorithm 
 """
 
 '''

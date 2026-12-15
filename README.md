@@ -31,10 +31,6 @@ Before running, set the following placeholders in `src/MOSES_Impacts_Algorithm_o
 - `[IMAGE_NAME]` = ''     #image name
 - `[IMAGE_TYPE]` = '.jpg' #image type or .png  or .tif ....
 
-- `[INPUT_DIR]`: folder with the input images
-- `[OUTPUT_DIR]`: folder for the results
-
-
 ## Citation
 Please cite the software release (see `CITATION.cff`, or the Zenodo record) and the corresponding paper.
 

@@ -5,16 +5,13 @@ Reference implementation of the image-processing workflow described in:
 
 - Paper 1: [S. Pietzsch, S. Wollny, P. Grimm. Separation and Analysis of Connected, Micrometer-
 Sized, High-Frequency Damage on Glass Plates due to Laser-Accelerated Material Fragments in Vacuum. Journal of Imaging. 2024], DOI: [https://doi.org/10.3390/jimaging10050101], (Chapter 5, Figure 7)
-- Paper 2: [S. Pietzsch, S. Wollny, and P. Grimm. From High to Low: A Numerical Experiment to
-Analyse Contour Detection at Resolution Loss in Images of Damaged Glass Plates. In
-Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing,
-Applications and Technologies. 2025.], DOI: [https://doi.org/10.1145/3773276.3774286], (Chapter 4)
+
 
 ## Versions
 | Version | Corresponds to |
 |---|---|
 | v1.0.0 | Workflow as published in Paper 1 (Chapter 5, Figure 7) | 
-| v2.0.0 | Revised workflow as described in Paper 2 (Chapter 4)| 
+
 
 ## Data
 The image datasets are available on Zenodo: https://doi.org/10.5281/zenodo.25238615

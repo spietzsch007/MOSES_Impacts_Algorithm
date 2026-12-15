@@ -4,14 +4,42 @@ title: "MOSES-Impacts Algorithm"
 type: software
 version: 2.0.0
 date-released: 2026-12-15
-doi: 10.5281/zenodo.25241991 
+doi: 10.5281/zenodo.25241991
 license: MIT
 authors:
   - family-names: "Pietzsch"
     given-names: "Sabrina"
     orcid: "https://orcid.org/0009-0006-6219-5642"
-repository-code: "https://github.com/spietzsch007/MOSES_Impacts_Algorithm"
+repository-code: "https://github.com/spietzsch007/MOSES"
 references:
+  - type: article
+    authors:
+      - family-names: "Pietzsch"
+        given-names: "Sabrina"
+      - family-names: "Wollny"
+        given-names: "Sebastian"
+      - family-names: "Grimm"
+        given-names: "Paul"
+    title: "Separation and Analysis of Connected, Micrometer-Sized, High-Frequency Damage on Glass Plates due to Laser-Accelerated Material Fragments in Vacuum"
+    journal: "Journal of Imaging"
+    year: 2024
+    doi: 10.3390/jimaging10050101
+  - type: conference-paper
+    authors:
+      - family-names: "Pietzsch"
+        given-names: "Sabrina"
+      - family-names: "Wollny"
+        given-names: "Sebastian"
+      - family-names: "Grimm"
+        given-names: "Paul"
+    title: "From High to Low: A Numerical Experiment to Analyse Contour Detection at Resolution Loss in Images of Damaged Glass Plates"
+    collection-title: "Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing"
+    year: 2025
+    doi: 10.1145/3773276.3774286
   - type: data
-    title: "Image datasets for Surface Damage on Glass Plates resulting from Laser-Matter Experiments"
+    authors:
+      - family-names: "Pietzsch"
+        given-names: "Sabrina"
+    title: "Image Datasets for Surface Damage on Glass Plates resulting from Laser-Matter Experiments"
+    year: 2026
     doi: 10.5281/zenodo.25238615

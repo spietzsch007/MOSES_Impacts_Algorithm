@@ -12,10 +12,10 @@ Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing,
 Applications and Technologies. 2025.], DOI: [https://doi.org/10.1145/3773276.3774286], (Chapter 4)
 
 ## Versions
-| Version | Corresponds to | Zenodo DOI |
+| Version | Corresponds to |
 |---|---|---|
-| v1.0.0 | Workflow as published in Paper 1 (Chapter 5, Figure 7) | [added after release] |
-| v2.0.0 | Revised workflow as described in Paper 2 (Chapter 4)| [added after release] |
+| v1.0.0 | Workflow as published in Paper 1 (Chapter 5, Figure 7) | 
+| v2.0.0 | Revised workflow as described in Paper 2 (Chapter 4)| 
 
 ## Data
 The image datasets are available on Zenodo: https://doi.org/10.5281/zenodo.25238615

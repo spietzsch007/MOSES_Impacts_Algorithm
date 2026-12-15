@@ -42,8 +42,8 @@ IMAGE_NAME = ''
 IMAGE_TYPE = '.jpg' #.png .tif etc.
 INPUT_PATH = f'{IMAGE_PATH}{IMAGE_NAME}{IMAGE_TYPE}'
 
-PIXEL_SIZE = 0.0000005          # meters per pixel (0.5 µm)
-SAVE_PATH = 'C:/Users/Sabrina/Desktop/test_plots/'
+PIXEL_SIZE = None          # meters per pixel, must be set!
+SAVE_PATH = ''
 OUTPUT_DIR = f'{SAVE_PATH}outputs/'
 
 MIN_AREA_PX = 100               # delete object area

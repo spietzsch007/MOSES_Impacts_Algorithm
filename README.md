@@ -1,4 +1,4 @@
-# MOSES-Impacts Algorithm
+# MOSES-Impacts Algorithm 
 Method for Outlining and Separating Existing Surface—Impacts on Glass 
 
 Reference implementation of the image-processing workflow described in:

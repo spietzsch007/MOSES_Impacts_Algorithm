@@ -10,7 +10,7 @@ authors:
   - family-names: "Pietzsch"
     given-names: "Sabrina"
     orcid: "https://orcid.org/0009-0006-6219-5642"
-repository-code: "https://github.com/spietzsch007/MOSES"
+repository-code: "https://github.com/spietzsch007/MOSES_Impacts_Algorithm"
 references:
   - type: article
     authors:

@@ -13,7 +13,7 @@ Applications and Technologies. 2025.], DOI: [https://doi.org/10.1145/3773276.377
 
 ## Versions
 | Version | Corresponds to |
-|---|---|---|
+|---|---|
 | v1.0.0 | Workflow as published in Paper 1 (Chapter 5, Figure 7) | 
 | v2.0.0 | Revised workflow as described in Paper 2 (Chapter 4)| 
 
